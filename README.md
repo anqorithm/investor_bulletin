@@ -107,7 +107,7 @@ $ python3 -m venv investor_bulletin
 $ source investor_bulletin/bin/activate
 
 # Install dependencies
-$ pip3 install -r requirements.txt
+$ pip3 install -r src/requirements.txt
 
 # Run underling infrastructure
 $ cd dev_setup/ && make up && chmod a+x up && ./up
